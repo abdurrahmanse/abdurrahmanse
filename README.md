@@ -32,12 +32,6 @@ I research and build AI-driven solutions to complex, real-world problems—bring
 
 ---
 
-## 💻 Tech Focus
-
-<a href="https://github.com/abdurrahmanse"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrahmanse&layout=compact&theme=nord&show_icons=true&hide=html&langs_count=8&cache_seconds=1800" alt="Top Languages" width="100%"></a>
-
----
-
 ## 🤝 Contact & Professional Links
 
 For consulting, collaboration, or professional opportunities in AI/ML, forward-deployed engineering, and growth, please connect through the channels below.
@@ -48,3 +42,12 @@ For consulting, collaboration, or professional opportunities in AI/ML, forward-d
 - 🐙 **GitHub:** [github.com/abdurrahmanse](https://github.com/abdurrahmanse)
 - 📄 **Resume:** [View my resume](https://abdurrahmans.vercel.app/resume/resume.pdf)
 - ☕ **Support:** [Support my work](https://buymeacoffee.com/abdurrahman.learn)
+
+---
+
+
+## 💻 Tech Focus
+
+<a href="https://github.com/abdurrahmanse"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrahmanse&layout=compact&theme=nord&show_icons=true&hide=html&langs_count=8&cache_seconds=1800" alt="Top Languages" width="100%"></a>
+
+---
