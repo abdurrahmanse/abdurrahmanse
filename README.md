@@ -2,7 +2,7 @@
 
 # 👨‍💻 Abdur Rahman
 
-### 🧠 AI/ML Researcher ⚙️ AI-Driven Full-Stack Systems Engineer 📈 Growth Professional
+### 🧬 AI/ML Researcher | 🚀 Forward Deployed Engineer | 🎯 Growth Professional
 
 🚀 I build intelligent systems that turn complex data problems into measurable business results. My work sits at the intersection of machine learning, full-stack engineering, and data-driven growth.
 
@@ -16,11 +16,11 @@
 
 ## 🛠️ Core Competencies
 
-- 💻 **Programming:** TypeScript, Python, SQL
-- 🌐 **Full-Stack Development:** React, Next.js, FastAPI
-- 🤖 **Machine Learning:** AI/ML, DL/CV, NLP, PyTorch
-- ☁️ **Cloud & Infrastructure:** CI/CD, Testing, Docker, AWS, Vercel
-- 📊 **Growth & Analytics:** SEO, Analytics, Advertising
+- 🧬 **AI/ML Research:** Deep Learning, Computer Vision, NLP, PyTorch
+- 🚀 **Forward Deployment:** Rapid Prototyping, Customer Solutioning, AI System Integration
+- 🎯 **Growth Strategy:** SEO, Analytics, Advertising, Conversion Optimization
+- 💻 **Software Engineering:** TypeScript, Python, SQL, React, Next.js, FastAPI
+- ☁️ **Cloud & Infrastructure:** AWS, Docker, CI/CD, Testing, Vercel
 
 ---
 
