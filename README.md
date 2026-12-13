@@ -16,7 +16,7 @@ I research and build AI-driven solutions to complex, real-world problems—bring
 
 ## 🛠️ Core Expertise
 
-- 🧬 **AI/ML Research:** Deep learning, computer vision, NLP, PyTorch
+- 🧬 **AI/ML Research:** Machine learning, deep learning, computer vision, NLP, PyTorch
 - 🚀 **FDE:** Prototyping, discovery, AI integration, delivery
 - 🎯 **Growth Strategy:** GTM, positioning, validation, monetization, growth
 - 💻 **Software Engineering:** Full-cycle development, backend, APIs, databases, security
