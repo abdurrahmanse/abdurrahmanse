@@ -6,8 +6,6 @@
 
 I research and build AI-driven solutions to complex, real-world problems—bringing together machine learning, software engineering, and data-informed growth. I work with teams to turn business needs into practical systems and measurable outcomes.
 
-<a href="https://buymeacoffee.com/abdurrahman.learn" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
 
 ## 🛠️ Core Expertise
 
