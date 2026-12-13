@@ -8,11 +8,6 @@ I research and build AI-driven solutions to complex, real-world problems—bring
 
 <a href="https://buymeacoffee.com/abdurrahman.learn" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
----
-
-🔗 **Explore my work:** [abdurrahmans.vercel.app](https://abdurrahmans.vercel.app)
-
----
 
 ## 🛠️ Core Expertise
 
