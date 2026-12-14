@@ -2,7 +2,7 @@
 
 # 👨‍💻 Abdur Rahman
 
-### 🧬 AI/ML Researcher | 🚀 Forward Deployed Engineer | 🎯 Go-to-Market Professional
+### 🧬 AI/ML Researcher | 🚀 Forward Deployed Minded Engineer | 🎯 Go-to-Market Professional
 
 I research and build AI-driven solutions to complex, real-world problems—bringing together machine learning, software engineering, and data-informed growth. I work with teams to turn business needs into practical systems and measurable outcomes.
 
