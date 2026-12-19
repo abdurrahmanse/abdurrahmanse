@@ -1,11 +1,10 @@
-[![Portfolio cover](/assets/abdurrahman.webp)](https://abdurrahmans.vercel.app)
+<a href="https://github.com/abdurrahmanse"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrahmanse&layout=compact&theme=nord&show_icons=true&hide=html&langs_count=8&cache_seconds=1800" alt="Top Languages" width="100%"></a>
 
 # 👨‍💻 Abdur Rahman
 
 ### 🧬 AI/ML Researcher | 🚀 Forward Deployed Minded Engineer | 🎯 Go-to-Market Professional
 
 I research and build AI-driven solutions to complex, real-world problems—bringing together machine learning, software engineering, and data-informed growth. I work with teams to turn business needs into practical systems and measurable outcomes.
-
 
 ## 🛠️ Core Expertise
 
@@ -14,8 +13,6 @@ I research and build AI-driven solutions to complex, real-world problems—bring
 - 🎯 **Growth Strategy:** GTM, positioning, validation, monetization, growth
 - 💻 **Software Engineering:** Full-cycle development, backend, APIs, databases, security
 - ☁️ **Cloud & Infrastructure:** AWS, Docker, CI/CD, testing, Vercel
-
-
 
 ## 🎓 Background
 
@@ -35,12 +32,5 @@ For consulting, collaboration, or professional opportunities in AI/ML, forward-d
 - 🐙 **GitHub:** [github.com/abdurrahmanse](https://github.com/abdurrahmanse)
 - 📄 **Resume:** [View my resume](https://abdurrahmans.vercel.app/resume/resume.pdf)
 - ☕ **Support:** [Support my work](https://buymeacoffee.com/abdurrahman.learn)
-
----
-
-
-## 💻 Tech Focus
-
-<a href="https://github.com/abdurrahmanse"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurrahmanse&layout=compact&theme=nord&show_icons=true&hide=html&langs_count=8&cache_seconds=1800" alt="Top Languages" width="100%"></a>
 
 ---
